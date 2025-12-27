@@ -1,0 +1,23 @@
+# Dependencies
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Model files (too large for GitHub - use Git LFS or download separately)
+models/gpt2-turkish/model.safetensors
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Large data files
+*.zip
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Jupyter
+.ipynb_checkpoints/
