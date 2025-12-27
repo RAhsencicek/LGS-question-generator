@@ -19,7 +19,7 @@ Bu proje, **T.C. Millî Eğitim Bakanlığı (MEB)** tarafından yayınlanan **L
 
 ### ✨ Özellikler
 
-- 📝 **1548 soru** (387 orijinal + 1161 augmented)
+- 📝 **1548 soru** 
 - 📅 **7 akademik yıl** kapsamı (2018-2025)
 - 🤖 **Fine-tuned GPT-2** Türkçe model
 - 🎯 **4 seçenekli** çoktan seçmeli format
